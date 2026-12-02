@@ -1,0 +1,16 @@
+[
+  {
+    "repository": "android_kernel_xiaomi_flame",
+    "target_path": "kernel/xiaomi/flame"
+  },
+  {
+    "repository": "flame4blame/proprietary_vendor_xiaomi_flame",
+    "target_path": "vendor/xiaomi/flame",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "LineageOS/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "branch": "lineage-24.0"
+  }
+]
