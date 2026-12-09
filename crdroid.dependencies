@@ -1,7 +1,7 @@
 [
   {
     "repository": "crdroidandroid/android_kernel_xiaomi_flame",
-    "target_path": "device/xiaomi/flame-kernal",
+    "target_path": "device/xiaomi/flame-kernel",
     "branch": "17.0"
   },
   {
@@ -9,8 +9,8 @@
     "target_path": "vendor/xiaomi/flame",
     "branch": "lineage-24.0"
   {
-    "repository":crdroidandroid/android_hardware_dolby",
-    "target_path":hardware/dolby
+    "repository":"crdroidandroid/android_hardware_dolby",
+    "target_path":"hardware/dolby"
     "branch": "17.0-flame"   
 },
 {
