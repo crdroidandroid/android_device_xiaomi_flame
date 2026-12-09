@@ -5,9 +5,10 @@
     "branch": "17.0"
   },
   {
-    "repository": "flame4blame/proprietary_vendor_xiaomi_flame",
+    "repository": "crdroidandroid/proprietary_vendor_xiaomi_flame",
     "target_path": "vendor/xiaomi/flame",
-    "branch": "lineage-24.0"
+    "branch": "17.0"
+  },
   {
     "repository":"crdroidandroid/android_hardware_dolby",
     "target_path":"hardware/dolby"
