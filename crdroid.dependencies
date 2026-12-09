@@ -11,7 +11,7 @@
   },
   {
     "repository":"crdroidandroid/android_hardware_dolby",
-    "target_path":"hardware/dolby"
+    "target_path":"hardware/dolby",
     "branch": "17.0-flame"   
 },
 {
