@@ -1,6 +1,6 @@
 [
   {
-    "repository": "android_kernel_xiaomi_flame",
+    "repository": "crdroidandroid/android_kernel_xiaomi_flame",
     "target_path": "device/xiaomi/flame-kernal",
     "branch": "17.0"
   },
