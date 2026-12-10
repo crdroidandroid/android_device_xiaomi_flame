@@ -13,8 +13,8 @@
     "repository":"crdroidandroid/android_hardware_dolby",
     "target_path":"hardware/dolby",
     "branch": "17.0-flame"   
-},
-{
+  },
+  {
     "repository": "crdroidandroid/android_hardware_xiaomi",
     "target_path": "hardware/xiaomi"
   }
