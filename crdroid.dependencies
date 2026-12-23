@@ -1,5 +1,15 @@
 [
   {
+    "repository": "crdroidandroid/android_device_xiaomi_sm4450-common",
+    "target_path": "device/xiaomi/sm4450-common",
+    "branch": "17.0"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_xiaomi_sm4450-common",
+    "target_path": "vendor/xiaomi/sm4450-common",
+    "branch": "17.0"
+  },
+  {
     "repository": "crdroidandroid/android_kernel_xiaomi_flame",
     "target_path": "device/xiaomi/flame-kernel",
     "branch": "17.0"
@@ -10,11 +20,11 @@
     "branch": "17.0"
   },
   {
-    "repository":"crdroidandroid/android_hardware_dolby",
-    "target_path":"hardware/dolby",
-    "branch": "17.0-flame"   
-},
-{
+    "repository": "crdroidandroid/android_hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "17.0-flame"
+  },
+  {
     "repository": "crdroidandroid/android_hardware_xiaomi",
     "target_path": "hardware/xiaomi",
     "branch": "17.0"
