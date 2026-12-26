@@ -37,4 +37,4 @@ $(call inherit-product, device/xiaomi/sm4450-common/common.mk)
 $(call inherit-product, vendor/xiaomi/flame/flame-vendor.mk)
 
 # Soong namespaces
-PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
+PRODUCT_SOONG_NAMESPACES += device/xiaomi/flame
