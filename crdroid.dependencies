@@ -1,11 +1,5 @@
 [
   {
-    "repository": "android_device_xiaomi_flame",
-    "target_path": "device/xiaomi/flame",
-    "remote": "crdroid",
-    "branch": "17.0"
-  },
-  {
     "repository": "android_device_xiaomi_sm4450-common",
     "target_path": "device/xiaomi/sm4450-common",
     "remote": "crdroid",
